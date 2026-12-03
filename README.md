@@ -1,8 +1,8 @@
 # RyujinWARE™
 
-**Independent Software Development | Reverse Engineering | AI Research | Operating System Development**
+**Independent Software Development | Reverse Engineering | AI Research | Operating System Development** | ROCm Certified Associate | Graphic Enhancing Software Engineer
 
-RyujinWARE™ is an independent software development initiative founded by Shoumetsu Ryu (Reshii S.), focused on Linux applications, reverse engineering, artificial intelligence, firmware development, and operating system engineering.
+RyujinWARE™ is an independent software development initiative founded by Shoumetsu Ryu (Reshii S.), focused on Linux applications, reverse engineering, artificial intelligence, firmware development, Graphic Engine, Upscaling technology. and operating system engineering.
 
 Our work spans practical desktop software, embedded hardware research, and experimental system technologies. Each project is developed with an emphasis on functionality, hardware compatibility, user control, and long-term maintainability.
 
@@ -33,6 +33,9 @@ The application provides a centralized interface for managing Gamescope paramete
 Development includes Steam integration, MangoHUD support through Gamescope, and additional display and performance configuration. Future plans include frame-generation support and LACT integration.
 
 RyuSCOPE GS is currently the primary application being prepared for public release.
+
+**EDIT**
+Adding to this is the further endeavor of AI Native Upscaling Technology experiments.... RyujinWARE NAISR (Nye-seer) - Neural AI Super Resolution Upscaling and Frame Generation Technology
 
 ### RyuSECT
 **In Development**
