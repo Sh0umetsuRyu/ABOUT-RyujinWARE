@@ -30,7 +30,7 @@ RyuSCOPE GS is a graphical interface for Gamescope on Linux, designed to simplif
 
 The application provides a centralized interface for managing Gamescope parameters without requiring users to configure launch commands manually.
 
-Development includes Steam integration, MangoHUD support through Gamescope, and additional display and performance configuration. Future plans include frame-generation support through Developer Lain's AFMF-Linux and LACT integration.
+Development includes Steam integration, MangoHUD support through Gamescope, and additional display and performance configuration. Future plans include frame-generation support through Developer Lain's (serialexperimentslainnnn) AFMF-Linux Project and LACT integration.
 
 RyuSCOPE GS is currently the primary application being prepared for public release.
 
