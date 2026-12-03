@@ -34,8 +34,11 @@ Development includes Steam integration, MangoHUD support through Gamescope, and 
 
 RyuSCOPE GS is currently the primary application being prepared for public release.
 
-**EDIT**
-Adding to this is the further endeavor of AI Native Upscaling Technology experiments.... RyujinWARE NAISR (Nye-seer) - Neural AI Super Resolution Upscaling and Frame Generation Technology
+### RyujinWARE NAISR (nye-seer)
+**Research & Early Development**
+
+Neural AI Super Resolution Upscaling and
+Frame Generation Technology.
 
 ### RyuSECT
 **In Development**
