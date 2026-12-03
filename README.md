@@ -67,8 +67,9 @@ Rather than developing separate AI systems for individual tools, RyuKORE is bein
 
 RyuKORE is separate from the Echo Fox AI™ personal assistant project, although interoperability between the two is planned.
 
-### RyuSpark Cinder / Terra
+### RyuSpark Cinder / Terra 
 **In Development**
+**(Project Temporarily Oh Hold)**
 
 RyuSpark Cinder / Terra is a multi-platform gaming frontend and firmware development project targeting embedded handheld systems.
 
