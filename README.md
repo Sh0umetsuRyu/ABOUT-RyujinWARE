@@ -24,7 +24,7 @@ The project supports software research, technical documentation, development pla
 ## Current Projects
 
 ### RyuSCOPE GS
-**In Development | Preparing for Initial Release** | **WIP Releases available**
+**Maintenance Development** | **WIP Builds Available** | **Upscaling and Frame Generation Research Transitioning to Project NAISR** |
 
 RyuSCOPE GS is a graphical interface for Gamescope on Linux, designed to simplify game launching, resolution scaling, display configuration, and performance monitoring.
 
